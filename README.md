@@ -21,10 +21,25 @@ Building hands-on projects with AWS, Terraform, Docker and CI/CD technologies.
 
 ---
 
+## ⭐ Featured Project
+
+### [Give a Hand: Containerised App on AWS ECS Fargate](https://github.com/mahamedm1/give-a-hand-app-ecs-deployment)
+
+A React skill-swap application deployed as a containerised service on AWS, with all infrastructure written in Terraform.
+
+- **ECS Fargate** across two Availability Zones, with containers in private subnets behind an HTTPS **Application Load Balancer**
+- Modular **Terraform** (VPC, ALB, ECS, IAM, ACM, Route 53, CloudWatch) with remote **S3** state and native state locking
+- **GitHub Actions** CI/CD with **OIDC** authentication, **Trivy** image scanning and **Checkov/TFLint** checks
+- **pre-commit** hooks for formatting, validation, linting and secret detection
+- Cost-aware design: single NAT gateway, minimal Fargate sizing, ECR lifecycle policy and log retention
+
+---
+
 ## 🚀 Projects
 
 | Project | Description |
 |---------|-------------|
+| [Give a Hand on AWS ECS](https://github.com/mahamedm1/give-a-hand-app-ecs-deployment) | Containerised React app on ECS Fargate with Terraform, HTTPS, CloudWatch logging and a GitHub Actions pipeline with security scanning. |
 | [AWS Secure Network Infrastructure](https://github.com/mahamedm1/aws-secure-network-infrastructure) | Designed AWS networking with public/private subnets, routing, NAT Gateway and security controls. |
 | [AWS Multi-AZ Web Application Deployment](https://github.com/mahamedm1/aws-multi-az-web-application-deployment) | Deployed EC2 instances across multiple Availability Zones with an Application Load Balancer and health checks. |
 | [GitHub Actions CI/CD Pipeline](https://github.com/mahamedm1/github-actions-ci-pipeline) | Automated Python linting, Docker image builds and publishing to Docker Hub using GitHub Actions. |
@@ -44,20 +59,20 @@ Building hands-on projects with AWS, Terraform, Docker and CI/CD technologies.
 
 ### ⚙️ Engineering Focus
 
-- **Cloud Infrastructure:** AWS EC2, VPC, networking, load balancing and security groups
-- **Infrastructure as Code:** Terraform and cloud-init automation
-- **Containerisation:** Docker, Docker Compose and multi-service applications
-- **CI/CD:** GitHub Actions, automated validation and Docker image publishing
+- **Cloud Infrastructure:** AWS ECS Fargate, EC2, VPC, ALB, IAM, Route 53, ACM and CloudWatch
+- **Infrastructure as Code:** Terraform (modular, remote state with locking) and cloud-init automation
+- **Containerisation:** Docker multi-stage builds, nginx, Docker Compose and ECR
+- **CI/CD & Security:** GitHub Actions, OIDC, Trivy, Checkov, TFLint and pre-commit
 - **Systems & Networking:** Linux, Bash, SSH, TCP/IP and troubleshooting
 
 ---
 
 ## 🎯 Current Focus
 
-- Building containerised application infrastructure on AWS
-- Developing reusable Infrastructure as Code configurations
-- Improving CI/CD automation and deployment workflows
-- Strengthening cloud architecture and troubleshooting skills
+- Running containerised applications on AWS ECS Fargate
+- Building secure CI/CD pipelines with OIDC and integrated security scanning
+- Developing reusable, modular Terraform
+- Strengthening cloud architecture, monitoring and troubleshooting skills
 
 **Up Next:** Kubernetes
 
@@ -67,9 +82,7 @@ Building hands-on projects with AWS, Terraform, Docker and CI/CD technologies.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mahamedm1&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mahamedm1&layout=compact&theme=github_dark&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=mahamedm1&theme=github-dark-blue&hide_border=true)
 
 </div>
 
