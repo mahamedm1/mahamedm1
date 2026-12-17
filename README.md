@@ -30,7 +30,7 @@ A React skill-swap application deployed as a containerised service on AWS, with 
 - **ECS Fargate** across two Availability Zones, with containers in private subnets behind an HTTPS **Application Load Balancer**
 - Modular **Terraform** (VPC, ALB, ECS, IAM, ACM, Route 53, CloudWatch) with remote **S3** state and native state locking
 - **GitHub Actions** CI/CD with **OIDC** authentication, **Trivy** image scanning and **Checkov/TFLint** checks
-- **pre-commit** hooks for formatting, validation, linting and secret detection
+- **Pre-commit** hooks for formatting, validation, linting and secret detection
 - Cost-aware design: single NAT gateway, minimal Fargate sizing, ECR lifecycle policy and log retention
 
 ---
